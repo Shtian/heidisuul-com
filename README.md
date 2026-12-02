@@ -1,6 +1,6 @@
 # heidisuul.com
 
-Personal website for Heidi Suul — illustrator, graphic designer, and comic artist.
+Personal website for Heidi Suul — illustrator, user experience designer, and comic artist.
 
 Built with [Astro](https://astro.build) and deployed on Vercel.
 
